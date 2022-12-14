@@ -1,4 +1,4 @@
-Welcome to the team-python wiki!
+Welcome to the team-python wiki! :snake: 
 
 You'll find links to pages with notes from our monthly meeting here.
 
