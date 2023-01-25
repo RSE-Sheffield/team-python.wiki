@@ -10,7 +10,7 @@ The deep neural network framework [TensorFlow](https://www.tensorflow.org/) whic
 + [Improve Performance](https://www.tensorflow.org/guide/data_performance)
 + [Analyse Performance](https://www.tensorflow.org/guide/data_performance_analysis)
 
-Because of the inter-play between CPU and GPU processing and the scheduling between the two one very simple improvement in execution time of code can be obtained by using [preprocessing](https://www.tensorflow.org/guide/keras/preprocessing_layers) so that the CPU prepares the next chunk of data for processing whilst the GPU is processing the current chunk. This shortens the length of a cycles and reduces the time either CPU or GPU are idle.
+Because of the inter-play between CPU and GPU processing and scheduling between the two one very simple improvement in execution time of code can be obtained by using [preprocessing](https://www.tensorflow.org/guide/keras/preprocessing_layers) so that the CPU prepares the next chunk of data for processing whilst the GPU is processing the current chunk. This shortens the length of a cycles and reduces the time either CPU or GPU are idle.
 
 
 # Links
