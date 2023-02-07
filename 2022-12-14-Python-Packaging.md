@@ -987,3 +987,5 @@ packaging and dependencies.
 - [PDM - Python package and Dependency
   Manager](https://pdm.fming.dev/latest/)
 - [Why you shouldn't invoke setup.py directly](https://blog.ganssle.io/articles/2021/10/setup-py-deprecated.html)
+- [versioneer](https://github.com/python-versioneer/python-versioneer)
+- [setuptools_scm](https://github.com/pypa/setuptools_scm) an alternative to `versioneer` from the Python Packaging Authority
