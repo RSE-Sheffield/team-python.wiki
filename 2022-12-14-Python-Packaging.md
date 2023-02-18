@@ -41,7 +41,7 @@ under `tests`
 
 In older versions of Python (\<3.3) a `__init__.py` was required in
 every directory and sub-directory that was to be a module/sub-module. In
-more recent versions of Python (\>\\=3.3) they are not essential though
+more recent versions of Python (\>\=3.3) they are not essential though
 as Python uses [namespace
 packages](https://docs.python.org/3/reference/import.html#namespace-packages).
 But in most cases its simpler to include such a file in the top level of
