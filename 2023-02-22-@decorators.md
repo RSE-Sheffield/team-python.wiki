@@ -296,4 +296,5 @@ Pydantic, which is used for enforcing typing of objects, has a [validation<sub>d
 -   [Python Property Decorator](https://www.pythontutorial.net/python-oop/python-property-decorator/)
 -   [Primer on Python Decorators - Real Python](https://realpython.com/primer-on-python-decorators/)
 -   [Getters and Setters: Manage Attributes in Python – Real Python](https://realpython.com/python-getter-setter/)
+-   [Meaning of @staticmethod and @classmethod decorators](https://stackoverflow.com/questions/12179271/meaning-of-classmethod-and-staticmethod-for-beginner#12179752)
 
