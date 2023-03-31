@@ -982,6 +982,7 @@ packaging and dependencies.
   Specifications](https://packaging.python.org/en/latest/specifications/)
 - [Packaging Python
   Projects](https://packaging.python.org/en/latest/tutorials/packaging-projects/)
+- [Python package structure information — pyOpenSci Python Packaging Guide](https://www.pyopensci.org/python-package-guide/package-structure-code/intro.html)
 - [Packaging Data files in a Python
   Distribution](https://github.com/wimglenn/resources-example)
 - [PDM - Python package and Dependency
