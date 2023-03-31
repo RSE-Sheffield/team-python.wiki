@@ -275,12 +275,15 @@ count = true
 
 ### `tool.setuptools_scm`
 
-[setuptools~scm~](https://github.com/pypa/setuptools_scm/) is a simple to use extension to setuptools that dynamically
-sets the package version based on the version control data.
+[setuptools_scm](https://github.com/pypa/setuptools_scm/) is a simple to use extension to setuptools that dynamically
+sets the package version based on the version control data. It is important to note that by default will attempt to bump the version you are releasing. The configuration below forces the use of the current `git tag`.
 
 ``` {.toml}
 [tool.setuptools_scm]
 write_to = "tcx2gpx/_version.py"
+version_scheme = "post-release"
+local_scheme = "no-local-version"
+git_describe_command = "git describe --tags"
 ```
 
 ### `tool.ruff`
