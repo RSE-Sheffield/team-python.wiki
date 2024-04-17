@@ -26,6 +26,7 @@ Pytest claims:
 
 ### parameterising
 
++ [@ns-rse : PyTest Parameterisation](https://blog.nshephard.dev/posts/pytest-param/)
 + [Conditional raising](https://docs.pytest.org/en/7.1.x/example/parametrize.html#parametrizing-conditional-raising)
  - https://stackoverflow.com/questions/235025/why-should-unit-tests-test-only-one-thing
  - https://stackoverflow.com/questions/67552586/pytest-mixing-exception-testing-using-pytest-mark-parametrize
@@ -39,8 +40,21 @@ Pytest has [fixtures](https://docs.pytest.org/en/7.1.x/explanation/fixtures.html
 > Fixtures define the steps and data that constitute the arrange phase of a test [...]. In pytest, they are functions you define that serve this purpose. They can also be used to define a test’s act phase; this is a powerful technique for designing more complex tests.
 
 Usage:
-- `@pytest.fixture`
-- Not limited to one fixture per test and fixtures can use other fixtures 
+
++ `@pytest.fixture`
++ Not limited to one fixture per test and fixtures can use other fixtures.
++ Fixtures can be parametrised.
+
+### Plugins
+
+There is a wealth of [plugins for Pytest](https://docs.pytest.org/en/7.1.x/reference/plugin_list.html). Some highlights are.
+
++ [pytest-benchmark](https://pypi.org/project/pytest-benchmark/) - benchmark your tests.
++ [pytest-mpl](https://pypi.org/project/pytest-mpl/) - test your Matplotlib graphs.
++ [pytest-xdist](https://pypi.org/project/pytest-xdist/) - multithreading of tests suite.
++ [pytest-regtest](https://pypi.org/project/pytest-regtest/) - regression tests for output.
++ [pytest-regressions](https://pypi.org/project/pytest-regressions/) - another regression test framework.
++ [inline-snapshots](https://15r10nk.github.io/inline-snapshot/pytest/#__tabbed_1_3) - is yet another way of performing regression tests.
 
 ## test case and test suite
 
